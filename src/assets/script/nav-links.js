@@ -7,7 +7,7 @@ class NavLinks extends HTMLElement {
 	connectedCallback() {
 		this._burger = this.querySelector('#menu-toggle');
 		this._header = this.closest('.header');
-		this.bgcCss = this.getAttribute('bgc-css');
+		this.bgCss = this.getAttribute('bg-css');
 
 		this._handleResize();
 		window.addEventListener('resize', this._handleResize);
@@ -15,7 +15,7 @@ class NavLinks extends HTMLElement {
 		this.addEventListener('click', (e) => {
 			const link = e.target.closest('a');
 
-			if (link) {
+			if (link !== null) {
 				this._burger.checked = false;
 				document.body.classList.remove('Ov-h');
 				this._syncHeaderBg();
@@ -41,7 +41,7 @@ class NavLinks extends HTMLElement {
 	};
 
 	_syncHeaderBg = () => {
-		this._header?.classList.toggle(this.bgcCss, this._burger.checked);
+		this._header?.classList.toggle(this.bgCss, this._burger.checked);
 	};
 }
 
