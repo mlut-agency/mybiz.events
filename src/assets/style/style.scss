@@ -1,0 +1,28 @@
+@use '@mlut/core' with (
+	$jit: (
+		'output': 'dist/assets/style/style.min.css',
+		'content': ['src/_data/**/*', 'src/assets/script/**/*'],
+		'autoprefixer': true,
+		'minify': true
+	),
+);
+
+a {
+	-webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+	-webkit-touch-callout: none;
+}
+
+html {
+	--ml-core100: #FFF;
+	--ml-core150: #BAC8F3;
+	--ml-core200: #0F172A;
+	--ml-core500: #D7DAE4;
+	--ml-core550: rgba(0, 0, 0, 0.50);
+	--ml-accent100: #193AA6;
+	--ml-accent150: #132B79;
+	--ml-accent200: #475569;
+	--ml-accent250: #F2F6FF;
+	--ml-accent300: #E4ECFF;
+	--ml-accent350: #234BD0;
+	--ml-accent400: rgba(183, 197, 234, 0.80);
+}
