@@ -1,0 +1,19 @@
+<%
+	const card = it.item;
+	const specialStyles = card.extraContent === 'sources'
+	? {
+		flex: 'md_Fld-r md_Gap4u md_Pt0',
+		text: 'md_Txa-s'
+	}
+	: '';
+%>
+
+<li class="D-f Fld-c Ai-c Jc-sb H100p P6u;6u;0 sm_P8u;8u;0 Bdrd5u Bgc-$accent450 W100p Bxsd1;1;6;0;$accent400 <%= specialStyles.flex %> <%= card.gridPosition %>">
+	<div class="W100p">
+		<h3 class="M0 Fns5u sm_Fns6u lg_Fns7u xxl_Fns8u Fnst-n Fnw600 md_Fnw400 Lnh120p Txa-c <%= specialStyles.text %>"><%= card.title %></h3>
+		<p class="-My1u;0 sm_-My3u;0 xxl_-My5u;0 Fns4u xxl_Fns5u Fnst-n Fnw400 Lnh150p Txa-c <%= specialStyles.text %>"><%= card.text %></p>
+	</div>
+	<% if (card.extraContent) { %>
+		<%- include(`./embedded/${card.extraContent}.ejs`) %>
+	<% } %>
+</li>

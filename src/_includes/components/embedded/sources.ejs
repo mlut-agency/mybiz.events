@@ -1,0 +1,17 @@
+<%
+	const sources = [
+		{name: 'source1', pos: 'T2p L10p xxl_T5p xxl_L20p'},
+		{name: 'source2', pos: 'T5p L55p xxl_T43p xxl_L63p'},
+		{name: 'source4', pos: 'T30p L48p xxl_T2p xxl_L50p'},
+		{name: 'source3', pos: 'T24p L18p xxl_T37p xxl_L35p xxl_Zi1'},
+		{name: 'source5', pos: 'T41p L0p xxl_T49p'},
+		{name: 'source6', pos: 'B0p L60p xxl_L58p xxl_Zi2'},
+		{name: 'source7', pos: 'D-n xxl_D T55p L16p'}
+	]
+%>
+
+<div class="Ps Mt5u W100p H50u sm_H70u Ov-h md_Mt0 md_H50u lg_H70u xxl_H80u">
+	<% for (let img of sources) { %>
+		<img src="../../assets/img/problems/sources/<%= img.name %>.svg" class="Ps-a W40p xxl_W30p H-a <%= img.pos %>"/>
+	<% } %>
+</div>
