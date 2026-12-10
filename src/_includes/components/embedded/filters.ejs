@@ -1,0 +1,15 @@
+<%
+	const messages = [
+		{name: 'tg-screen', pos: 'Gc1 Gr1/5'},
+		{name: 'message1', pos: 'Gc2 Gr1'},
+		{name: 'message2', pos: 'Gc2 Gr2'},
+		{name: 'message3', pos: 'Gc2 Gr3'},
+		{name: 'message4', pos: 'Gc2 Gr4'}
+	]
+%>
+
+<div class="Ovy-h Mt5u W100p D-g Gtc-t2 Clmg4u">
+	<% for (let img of messages) { %>
+		<img src="../../assets/img/problems/filters/<%= img.name %>.svg" class="W100p H-a <%= img.pos %>"/>
+	<% } %>
+</div>

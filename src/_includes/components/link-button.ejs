@@ -20,7 +20,7 @@
 %>
 
 <<%= tag %>
-	class="btn C-$accent900 <%= css.buttonShape %> <%= css.buttonColors %> <%= css.border %> <%= className %>"
+	class="btn <%= css.buttonShape %> <%= css.buttonColors %> <%= css.border %> <%= className %>"
 	<%= isLink ? `href=${it.url}` : '' %>
 	<%= tag === 'button' ? 'type="button"' : '' %>
 >

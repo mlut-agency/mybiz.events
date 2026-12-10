@@ -1,6 +1,6 @@
-<header class="header Ps-f Zi10 D-f Jc-sb Ai-c Gap2.5u W100p H-$headerH P3u;4u Bgc-$core100 md_P4u xl_P3u;20u xxl_P10u;25u;8u -Ts">
+<header class="header Ps-f Zi10 D-f Jc-sb Ai-c Gap2.5u W100p H-$headerH P3u;4u Bgc-$core100 md_P4u;6u lg_P4u;20u xxl_P10u;25u;8u -Ts">
 	<%# Logo %>
-	<a href="/#" id="header-logo" class="D-f Jc-sb Ai-c Gap1u md_Gap2.5u Txd-n Fls0 -Ts">
+	<a href="/#hero-section" id="header-logo" class="D-f Jc-sb Ai-c Gap1u md_Gap2.5u Txd-n Fls0 -Ts">
 		<img src="/assets/img/logo.svg" alt="mybiz.events logo" class="xl_W200 xxl_W260 H-a" width="172">
 	</a>
 
@@ -15,8 +15,8 @@
 				<nav class="md_Fl1 Mt3u md_M0">
 					<ul class="D-f Fld-c Gap2u Fns4u -All-sr md_Fld-r md_Jc-c md_Ai-c md_H100p md_Gap4u lg_Gap7u xxl_Fns5u">
 						<% for (let navLink of it.navLinks) {%>
-							<li class="-Ctx-link">
-								<a href="<%= navLink.link %>" class="D P2.5u;2u W100p ^link:_C-$accent150_a C-$core200 md_C-$accent350_h -Ts Txd-n">
+							<li>
+								<a href="<%= navLink.link %>" class="D P2.5u;2u W100p C-$core200 md_C-$accent350_h C-$accent150_a -Ts Txd-n">
 									<%= navLink.text %>
 								</a>
 							</li>

@@ -1,0 +1,14 @@
+[
+	{
+		"src": "card-tg",
+		"styles": "W30p T2p L-5p"
+	},
+	{
+		"src": "card-event",
+		"styles": "W65p T28p L14p"
+	},
+	{
+		"src": "card-calendar",
+		"styles": "W48p T52p L65p"
+	}
+]
