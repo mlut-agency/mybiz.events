@@ -1,14 +1,17 @@
 [
 	{
 		"src": "card-tg",
-		"styles": "W30p T2p L-5p"
+		"styles": "W30p T2p L-5p",
+		"alt": "Скриншот публикации в Telegram с анонсом мероприятия"
 	},
 	{
 		"src": "card-event",
-		"styles": "W65p T28p L14p"
+		"styles": "W65p T28p L14p",
+		"alt": "Информационная карточка события с датой и местом проведения"
 	},
 	{
 		"src": "card-calendar",
-		"styles": "W48p T52p L65p"
+		"styles": "W48p T52p L65p",
+		"alt": "Скриншот события, добавленного в календарь"
 	}
 ]

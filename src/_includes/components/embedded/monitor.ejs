@@ -1,0 +1,10 @@
+<%
+	const images = [
+		{name: "filters", pos: "L11p"},
+		{name: "sources", pos: "L47p"}
+	]
+%>
+
+<% for(let img of images) { %>
+	<img src="../../assets/img/solution/monitor/<%= img.name %>.png" class="Ps-a W40p H-a B0 <%= img.pos %>"/>
+<% } %>

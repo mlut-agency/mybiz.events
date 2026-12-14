@@ -1,0 +1,10 @@
+<%
+	const images = [
+		{name: "list", pos: "L5p W26p H-a B0"},
+		{name: "card-of-list", pos: "L22p W70p H-a B20p"}
+	]
+%>
+
+<% for(let img of images) { %>
+	<img src="../../assets/img/solution/list/<%= img.name %>.png" class="Ps-a <%= img.pos %>"/>
+<% } %>
