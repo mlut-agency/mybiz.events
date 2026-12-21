@@ -9,21 +9,21 @@ area: 'main'
 
 <%# Hero-section %>
 <section id="hero-section" class="Ps Zi1 D-f Fld-c Ai-c W100p Mt-$headerH P5u;0;10u lg_D-g lg_Gtc-t2 lg_Clmg10u md_P10u;0;15u lg_P10u;0;20u xxl_P10u;0;30u">
-	<h1 class="M0 Fns8u Lnh120p Txa-c lg_Gc1 lg_Gr1 lg_Txa-s lg_As-e xl_Fns10u xxl_Fns13u xxl_Lnh130p">
+	<h1 class="M0 Fns8u Lnh120p Txa-c lg_Gc1 lg_Gr1 lg_Txa-s lg_As-e xl_Fns10u xxl_Fns12u xxl_Lnh130p">
 		<span>Подбираем деловые офлайн мероприятия </span>
 		<span class="D-b C-$accent350">под ваши задачи</span>
 	</h1>
-	<strong class="Mt3u Fns4u Fnst-n Fnw400 Lnh150p Txa-c md_Mt6u md_W90p lg_Mt3u lg_W100p lg_Gc1 lg_Gr2 lg_Txa-s xxl_Fns5u xxl_Mt7u xxl_W85p">
+	<strong class="Mt3u Fns4u Fnst-n Fnw400 Lnh150p Txa-c md_Mt6u md_W90p lg_Mt3u lg_W100p lg_Gc1 lg_Gr2 lg_Txa-s lg_As-e xxl_Fns5u xxl_W85p">
 		Больше не нужно искать деловые мероприятия. Получайте только те, куда вам действительно стоит пойти.
 	</strong>
 
 	<%# decor %>
-	<div class="D-n lg_D Zi-1 W18p T60p L-12p Tf -Rt-15deg <%= bgCss %>"></div>
+	<div class="Zi-1 W45p T55p sm_T40p md_T66p L-20p Tf -Rt-15deg <%= bgCss %> lg_W20p lg_T55p lg_L-13p"></div>
 
 	<%# illustrations %>
-	<div class="D-n md_D-b Ps W70p Mt5p lg_Gc2 lg_Gr1/4 lg_Mt0 lg_W85p lg_Js-c Apcr500/438">
-		<div class="W48p T-20p R-18p <%= bgCss %>"></div>
-		<svg class="W100p H-a" viewBox="0 0 500 438">
+	<div class="D-n md_D Ps W70p Mt5p lg_Gc2 lg_Gr1/4 lg_Mt0 lg_W85p lg_Js-c Apcr500/438 xxl_W79p">
+		<div class="W48p T-20p R-20p <%= bgCss %>"></div>
+		<svg class="W100p H-a" width="500" height="438">
 			<use href="/assets/img/icons.svg#ellipse"></use>
 		</svg>
 
@@ -31,16 +31,16 @@ area: 'main'
 			<img src="/assets/img/hero/<%= img.src %>.png" class="Ps-a H-a <%= img.styles %>" alt="<%= img.alt %>"/>
 		<% } %>
 
-		<svg class="Ps-a L24p B71p W50p H-a" viewBox="0 0 256 81">
+		<svg class="Ps-a L24p B71p W50p H-a" width="256" height="81">
 			<use href="/assets/img/icons.svg#dotted-arrow-1"></use>
 		</svg>
-		<svg class="Ps-a L78p B47p W30p H-a" viewBox="0 0 173 55">
+		<svg class="Ps-a L78p B47p W30p H-a" width="173" height="55">
 			<use href="/assets/img/icons.svg#dotted-arrow-2"></use>
 		</svg>
 	</div>
 
 	<%# buttons %>
-	<div class="D-f Fld-c Ai-c Gap4u W100p Mt8u lg_Mxw100p lg_Fld-r lg_Gc1 lg_Gr3 lg_As-e xxl_Mt17u">
+	<div class="D-f Fld-c Ai-c Gap4u W100p Mt8u lg_Fld-r lg_Gc1 lg_Gr3 lg_As-e xxl_Mt10u">
 		<%- include('_includes/components/link-button.ejs', {
 			variant: "brand",
 			text: "Попробовать демо",
