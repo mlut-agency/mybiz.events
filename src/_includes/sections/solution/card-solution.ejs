@@ -1,0 +1,36 @@
+<%
+	const card = it.item;
+
+	const cardCss = {
+		direction: 'lg_Fld-r',
+		text: 'lg_Txa-s'
+	}
+
+	if (card.extraContent === 'events') {
+		cardCss.direction = 'lg_Fld-rr',
+		cardCss.text = 'lg_Txa-e'
+	}
+%>
+
+<li class="D-f Fld-c Ai-c Jc-sb H100p P6u;6u;0 sm_P8u;8u;0 Bdrd5u Bgc-$accent300 W100p Bxsd1;1;6;0;$accent400 <%= cardCss.direction %> lg_P0 lg_Gap5u lg_Bgc-tp lg_Bxsd-n xxl_Gap7u">
+	<div class="W100p">
+		<h3 class="M0 Fns5u sm_Fns6u lg_Fns7u xxl_Fns8u Fnw600 Lnh120p md_Lnh140p Txa-c <%= cardCss.text %>">
+			<% if (Array.isArray(card.title)) { %>
+				<% for (let caption of card.title) { %>
+					<span class="<%= caption.accent ? 'C-$accent350' : '' %>"><%= caption.text %></span>
+				<% } %>
+			<% } else { %>
+				<%= card.title %>
+			<% } %>
+		</h3>
+		<p class="-My1u;0 sm_-My3u;0 xxl_-My5u;0 Fns4u xxl_Fns5u Txa-c <%= cardCss.text %>"><%= card.text %></p>
+	</div>
+
+	<% if (card.decor) { %>
+	<div class="Ps Mt2u W100p Apcr2/1 lg_Bgc-$accent300 lg_M0 lg_Bxsd1;1;6;0;$accent400 lg_Bdrd20">
+		<% for (let img of card.decor.images) { %>
+			<img src="/assets/img/solution/<%= card.extraContent %>/<%= img.name %>.png" class="Ps-a H-a <%= img.pos %>"/>
+		<% } %>
+	</div>
+	<% } %>
+</li>

@@ -2,4 +2,78 @@
 layout: base.ejs
 area: 'main'
 ---
-<section></section>
+
+<%
+	const bgCss = "Ps-a Apcr1 Bgi-url('/assets/img/hero/circle-dots.svg') Bgr-nr Bgs-ct Bgp-c";
+%>
+
+<%# Hero-section %>
+<section id="hero-section" class="Ps Zi1 D-f Fld-c Ai-c W100p Mt-$headerH P5u;0;10u lg_D-g lg_Gtc-t2 lg_Clmg10u md_P10u;0;15u lg_P10u;0;20u xxl_Clmg15u xxl_Gtc3fr;2fr xxl_P10u;0;30u">
+	<h1 class="M0 Fns8u Lnh120p Txa-c lg_Gc1 lg_Gr1 lg_Txa-s lg_As-e xl_Fns10u xxl_Fns13u xxl_Lnh130p">
+		<span>Подбираем деловые офлайн мероприятия </span>
+		<span class="D-b C-$accent350">под ваши задачи</span>
+	</h1>
+	<strong class="Mt3u Fns4u Fnst-n Fnw400 Lnh150p Txa-c md_Mt6u md_W90p lg_Mt3u lg_W100p lg_Gc1 lg_Gr2 lg_Txa-s lg_As-e xxl_Fns5u xxl_W85p xxl_Mt7u">
+		Больше не нужно искать деловые мероприятия. Получайте только те, куда вам действительно стоит пойти.
+	</strong>
+
+	<%# decor %>
+	<div class="Zi-1 W45p T55p sm_T40p md_T66p L-20p Tf -Rt-15deg <%= bgCss %> lg_W20p lg_T55p lg_L-13p xxl_W240 xxl_L-10p"></div>
+
+	<%# illustrations %>
+	<div class="D-n md_D Ps W70p Mt5p lg_Gc2 lg_Gr1/4 lg_Mt0 lg_W85p lg_Js-c Apcr500/438 xxl_W500">
+		<div class="W48p T-20p R-18p <%= bgCss %>"></div>
+		<svg class="W100p H-a" width="500" height="438">
+			<use href="/assets/img/icons.svg#ellipse"></use>
+		</svg>
+
+		<% for(let img of it.cardsHeroDecor) { %>
+			<img src="/assets/img/hero/<%= img.src %>.png" class="Ps-a H-a <%= img.styles %>" alt="<%= img.alt %>"/>
+		<% } %>
+
+		<svg class="Ps-a L24p B71p W50p H-a" width="256" height="81">
+			<use href="/assets/img/icons.svg#dotted-arrow-1"></use>
+		</svg>
+		<svg class="Ps-a L78p B47p W30p H-a" width="173" height="55">
+			<use href="/assets/img/icons.svg#dotted-arrow-2"></use>
+		</svg>
+	</div>
+
+	<%# buttons %>
+	<div class="D-f Fld-c Ai-c Gap4u W100p Mt8u lg_Fld-r lg_Gc1 lg_Gr3 lg_As-e xxl_Mt16u">
+		<%- include('_includes/components/link-button.ejs', {
+			variant: "brand",
+			text: "Попробовать демо",
+			className: "Mnh12u Mxw120u lg_Mnh11u lg_Mxw67u"
+		}) %>
+		<%- include('_includes/components/link-button.ejs', {
+			variant: "white",
+			text: "Перейти к тарифам",
+			className: "Mnh12u Mxw120u lg_Mnh11u lg_Mxw67u"
+		}) %>
+
+	</div>
+</section>
+
+<%# Problems-section %>
+<section class="D-f Fld-c Ai-c Pb10u md_Pb15u lg_Pb20u xxl_Pb30u">
+	<h2 class="-My6u;0 sm_-My10u;0 lg_-My15u;0 Fns7u lg_Fns8u xxl_Fns11u Fnw400 Txa-c">Проблемы, которые мы решаем</h2>
+	<p class="-My2u;0 sm_-My4u;0 md_-My6u;0 Fns4u xxl_Fns5u Txa-c">Три причины, по которым мероприятия проходят мимо вас</p>
+
+	<ul class="-All-sr Mt6u sm_Mt8u md_Mt10u D-f Fld-c Ai-c Gap4u sm_Gap7u W100p md_D-g md_Gtc-t2 md_Ai-st">
+		<% for (let card of it.problems) { %>
+			<%- include('_includes/sections/problem/card-problem.ejs', {item: card}) %>
+		<% } %>
+	</ul>
+</section>
+
+<%# Solution-section %>
+<section class="D-f Fld-c Ai-c Pb10u md_Pb15u lg_Pb20u xxl_Pb30u">
+	<h2 class="-My6u;0 sm_-My10u;0 lg_-My15u;0 Fns7u lg_Fns8u xxl_Fns11u Fnw400 Txa-c">Наше решение</h2>
+
+	<ul class="-All-sr Mt6u sm_Mt8u md_Mt10u lg_Mt15u D-f Fld-c Ai-c Gap4u sm_Gap7u W100p lg_Gap20u">
+		<% for (let card of it.solution) { %>
+			<%- include('_includes/sections/solution/card-solution.ejs', {item: card}) %>
+		<% } %>
+	</ul>
+</section>

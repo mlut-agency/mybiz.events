@@ -1,0 +1,74 @@
+[
+	{
+		"title": [
+			{
+				"text": "Наш сервис",
+				"accent": false
+			},
+			{
+				"text": "мониторит",
+				"accent": true
+			},
+			{
+				"text": "мероприятия",
+				"accent": false
+			},
+			{
+				"text": "за вас",
+				"accent": true
+			}
+		],
+		"text": "Сайты, Telegram-каналы, рассылки, соцсети — нужно тратить время, чтобы проверить каждый источник.",
+		"extraContent": "monitor",
+		"decor": {
+			"images": [
+				{ "name": "filters", "pos": "L11p W40p B0" },
+				{ "name": "sources", "pos": "L47p W40p B0" }
+			]
+		}
+	},
+	{
+		"title": [
+			{
+				"text": "Удобный список",
+				"accent": false
+			},
+			{
+				"text": "релевантных",
+				"accent": true
+			},
+			{
+				"text": "событий",
+				"accent": false
+			}
+		],
+		"text": "Мероприятия агрегируются в единый удобный список.",
+		"extraContent": "events",
+		"decor": {
+			"images": [
+				{ "name": "events", "pos": "L5p W26p B0" },
+				{ "name": "card-event", "pos": "L22p W70p B20p" }
+			]
+		}
+	},
+	{
+		"title": [
+			{
+				"text": "Регистрация в один клик и ",
+				"accent": false
+			},
+			{
+				"text": "синхронизация с календарём",
+				"accent": true
+			}
+		],
+		"text": "На поиск, сравнение и добавление мероприятий в календарь уходит слишком много времени.",
+		"extraContent": "sync",
+		"decor": {
+			"images": [
+				{ "name": "card-sync", "pos": "L5p W75p B7p" },
+				{ "name": "calendar-sync", "pos": "L44p W50p B40p" }
+			]
+		}
+	}
+]
