@@ -18,6 +18,6 @@
 		<p class="-My1u;0 sm_-My3u;0 xxl_-My5u;0 Fns4u xxl_Fns5u Txa-c <%= cardCss.text %>"><%= card.text %></p>
 	</div>
 	<% if (card.extraContent) { %>
-		<%- include(`./embedded/${card.extraContent}.ejs`) %>
+		<%- include(`./${card.extraContent}.ejs`) %>
 	<% } %>
 </li>
