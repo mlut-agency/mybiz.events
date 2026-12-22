@@ -1,0 +1,11 @@
+<%
+	const card = it.item;
+%>
+
+<li class="D-f Fld-c Ai-c P4u;3u Bgc-$core100 Bd1;s;$accent200 Bdrd20 W100p md_P5u;3u">
+	<svg class="md_-Sz48" width="36" height="36">
+		<use href="/assets/img/icons.svg#<%= card.image %>"></use>
+	</svg>
+	<h3 class="-My2u;0 md_-My4u;0 Txa-c Fns5u Lnh120p md_Fnw700 md_Lnh140p xxl_Fns6u"><%= card.title %></h3>
+	<p class="-My1u;0 md_-My2u;0 Txa-c Lnh130p xxl_Fns5u"><%= card.text %></p>
+</li>

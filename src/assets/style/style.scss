@@ -31,3 +31,22 @@ html {
 	--ml-accent400: rgba(183, 197, 234, 0.80);
 	--ml-accent450: #EEEFF3;
 }
+
+.scroll-target {
+	scroll-margin-top: var(--ml-headerH);
+}
+
+.scroll-track {
+	scroll-snap-type: x mandatory;
+	-webkit-overflow-scrolling: touch;
+	scrollbar-width: none;
+	-ms-overflow-style: none;
+}
+
+.scroll-track::-webkit-scrollbar {
+	display: none;
+}
+
+.scroll-slide {
+	scroll-snap-align: start;
+}

@@ -1,0 +1,30 @@
+<footer id="footer" class="W100p D-f Fld-c Gap4u P6u;4u Bgc-$accent450 sm_Rwg2u sm_D-g sm_Gtc-t2 lg_Gtc-t3 md_P4u;6u lg_P4u;20u xxl_P10u;20u;8u">
+	<%# Logo %>
+	<a href="/#hero-section" id="header-logo" class="D-f Jc-sb Ai-c Gap1u md_Gap2.5u Txd-n Fls0 -Ts sm_Gc1 sm_Gr1 sm_As-st">
+		<img src="/assets/img/logo-new.svg" alt="mybiz.events logo" class="xl_W200 xxl_W260 H-a" width="172">
+	</a>
+
+	<ul class="D-f Ai-c Clmg4u Flw -All-sr sm_Gc1 sm_Gr2 lg_Gc2 lg_Gr1">
+		<% for (let navLink of it.navLinks) {%>
+			<li>
+				<a href="<%= navLink.link %>" class="D P2.5u;2u C-$core200 md_C-$accent350_h C-$accent150_a -Ts Txd-n">
+					<%= navLink.text %>
+				</a>
+			</li>
+		<% }%>
+	</ul>
+
+	<div class="D-f Fld-c As-fs sm_Gc2 sm_Gr1/5 lg_Js-fe lg_Gc3 lg_Gr1/4">
+		<span class="P2.5u;2u">ИП Ульянов Валентин Владимирович</span>
+		<span class="P2.5u;2u">ИНН 246315389791</span>
+		<span class="P2.5u;2u">ОГРНИП 326246800115135</span>
+	</div>
+
+	<div class="P2.5u;2u sm_Gc1 sm_Gr3 lg_Gc2 lg_Gr3">
+		<span>Сделано в <a href="https://agency.mlut.style" class="Txd-n C-$accent350 C-$accent150_a Bdb1;s;$accent350">mlut agency</a></span>
+	</div>
+
+	<a href="/#" class="D W-mc P2.5u;2u C-$core200 md_C-$accent350_h C-$accent150_a -Ts Txd-n sm_Gc1 sm_Gr4 lg_Gc2 lg_Gr2">
+		Политика конфиденциальности
+	</a>
+</footer>
