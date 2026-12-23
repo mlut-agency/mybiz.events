@@ -1,4 +1,4 @@
-@use '@mlut/core' with (
+@use '@mlut/core' as ml with (
 	$jit: (
 		'output': 'dist/assets/style/style.min.css',
 		'content': ['src/_data/**/*', 'src/assets/script/**/*'],
@@ -12,8 +12,17 @@ a {
 	-webkit-touch-callout: none;
 }
 
+h1, h2, h3, h4, h5, h6,
+p, ul, ol, blockquote, figure {
+  margin: 0;
+}
+
 p {
 	line-height: 150%;
+}
+
+h2 {
+	font-weight: 400;
 }
 
 html {
@@ -49,4 +58,8 @@ html {
 
 .scroll-slide {
 	scroll-snap-align: start;
+}
+
+.badge {
+	@include ml.apply('Fnw400 Fns4u M0 P2.5u;3u Bd1;s;$core200 Bdrd7u Bgc-$accent450 lg_Bgc-$core100 W-mc');
 }
