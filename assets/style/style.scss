@@ -1,4 +1,4 @@
-@use '@mlut/core' with (
+@use '@mlut/core' as ml with (
 	$jit: (
 		'output': 'dist/assets/style/style.min.css',
 		'content': ['src/_data/**/*', 'src/assets/script/**/*'],
@@ -6,15 +6,6 @@
 		'minify': true
 	),
 );
-
-a {
-	-webkit-tap-highlight-color: rgba(0, 0, 0, 0);
-	-webkit-touch-callout: none;
-}
-
-p {
-	line-height: 150%;
-}
 
 html {
 	--ml-core100: #FFF;
@@ -30,4 +21,36 @@ html {
 	--ml-accent350: #234BD0;
 	--ml-accent400: rgba(183, 197, 234, 0.80);
 	--ml-accent450: #EEEFF3;
+}
+
+a {
+	-webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+	-webkit-touch-callout: none;
+}
+
+p {
+	line-height: 150%;
+}
+
+h2 {
+	font-weight: 400;
+}
+
+.scroll-target {
+	scroll-margin-top: var(--ml-headerH);
+}
+
+.scroll-track {
+	scroll-snap-type: x mandatory;
+	-webkit-overflow-scrolling: touch;
+	scrollbar-width: none;
+	-ms-overflow-style: none;
+}
+
+.scroll-track::-webkit-scrollbar {
+	display: none;
+}
+
+.scroll-slide {
+	scroll-snap-align: start;
 }
