@@ -58,7 +58,7 @@ area: 'main'
 <%# Problems-section %>
 <section id="problems-section" class="scroll-target D-f Fld-c Ai-c Pb10u md:lg_Pb15u lg:xxl_Pb20u xxl_Pb30u">
 	<h2 class="Mt6u sm_Mt10u lg_mt15u Fns7u lg_Fns8u xxl_Fns11u Txa-c">Проблемы, которые мы решаем</h2>
-	<p class="Mt2u sm_Mt4u md_Mt6u Fns4u xxl_Fns5u Txa-c">Три причины, по которым мероприятия проходят мимо вас</p>
+	<p class="-My2u;6u sm_Mt4u md_Mt6u Fns4u xxl_Fns5u Txa-c">Три причины, по которым мероприятия проходят мимо вас</p>
 
 	<ul class="-All-sr Mt6u sm_Mt8u md_Mt10u lg_Mt11u D-f Fld-c Ai-c Gap4u sm_Gap7u W100p md_D-g md_Gtc-t2 md_Ai-st">
 		<% for (let card of it.problems) { %>
@@ -69,7 +69,7 @@ area: 'main'
 
 <%# Solution-section %>
 <section id="solution-section" class="scroll-target D-f Fld-c Ai-c Pb10u md:lg_Pb15u lg:xxl_Pb20u xxl_Pb30u">
-	<h2 class="Mt6u sm_Mt10u lg_Mt15u Fns7u lg_Fns8u xxl_Fns11u Txa-c">Наше решение</h2>
+	<h2 class="-My6u sm_Mt10u lg_Mt15u Fns7u lg_Fns8u xxl_Fns11u Txa-c">Наше решение</h2>
 
 	<ul class="-All-sr Mt6u sm_Mt8u md_Mt10u lg_Mt11u D-f Fld-c Ai-c Gap4u sm_Gap7u W100p lg_Gap20u">
 		<% for (let card of it.solution) { %>
@@ -80,7 +80,7 @@ area: 'main'
 
 <%# Advantages-section %>
 <section class="D-f Fld-c Ai-c Pb10u md:lg_Pb15u lg:xxl_Pb20u xxl_Pb30u">
-	<h2 class="Mt6u sm_Mt10u lg_Mt15u Fns7u lg_Fns8u xxl_Fns11u Txa-c">Преимущества</h2>
+	<h2 class="-My6u sm_Mt10u lg_Mt15u Fns7u lg_Fns8u xxl_Fns11u Txa-c">Преимущества</h2>
 
 	<ul class="-All-sr Mt6u sm_Mt8u md_Mt10u lg_Mt11u D-f Jc-c Fld-c Ai-c Gap4u sm_Gap7u W100p lg_Fld-r lg_Ai-str lg_Gap6u">
 		<% for (let card of it.advantages) { %>
@@ -94,13 +94,13 @@ area: 'main'
 %>
 
 <%# Price-section %>
-<section id="price-section" class="scroll-target D-f Fld-c Pb10u md:lg_Pb15u lg:xxl_Pb20u xxl_Pb30u lg_D-g lg_Gtc370;1fr;1fr lg_Clmg6u lg_Rwg11u">
-	<h2 class="Mt6u sm_Mt10u lg_Mt15u Fns7u lg_Fns8u xxl_Fns11u Txa-c lg_Gr1 lg_Gc1/4">Тариф</h2>
-	<p class="Mt5u Fns4u md_Fns5u Txa-c lg_Gr2 lg_Gc2/4 lg_Js-st lg_M0 lg_Fns7u xxl_Fns9u">Год подписки окупается с одной сделки.</p>
+<section id="price-section" class="scroll-target Mt6u sm_Mt10u lg_Mt15u D-f Fld-c Pb10u md:lg_Pb15u lg:xxl_Pb20u xxl_Pb30u lg_D-g lg_Gtc370;1fr;1fr lg_Gtr13u;11u;11u;1fr;82u lg_Clmg6u">
+	<h2 class="Fns7u lg_Fns8u xxl_Fns11u Txa-c lg_Gr1 lg_Gc1/4">Тариф</h2>
+	<p class="Mt5u Fns4u md_Fns5u Txa-c lg_Gr3 lg_Gc2/4 lg_Js-st lg_M0 lg_Fns7u xxl_Fns9u">Год подписки окупается с одной сделки.</p>
 
 	<%- include('_includes/sections/price/card-price-base.ejs') %>
 
-	<scroll-carousel class="Mt11u lg_Gc2/4 lg_Gr3/4 lg_As-e lg_M0 no-js">
+	<scroll-carousel class="Mt11u lg_Gc2/4 lg_Gr4/6 lg_As-e lg_M0 no-js">
 		<p class="Fns4u md_Fns5u">Посмотрите кейсы, чтобы сравнить:</p>
 		<ul class="scroll-track -All-sr Mt2.5u lg_Mt4u D-f Ai-str Gap4u Pr4u md_Pr10u lg_Pr20u Ovx-s Mr-4u md_Mr-10u lg_Mr-20u">
 			<% for (let card of it.cases) { %>
