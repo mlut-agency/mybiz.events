@@ -1,22 +1,14 @@
 [
 	{
-		"link":"/#",
+		"link":"/#problems-section",
 		"text":"Проблемы"
 	},
 	{
-		"link":"/#",
+		"link":"/#solution-section",
 		"text":"Решения"
 	},
 	{
-		"link":"/#",
-		"text":"Демо"
-	},
-	{
-		"link":"/#",
+		"link":"/#price-section",
 		"text":"Тарифы"
-	},
-	{
-		"link":"/#",
-		"text":"Блог"
 	}
 ]
