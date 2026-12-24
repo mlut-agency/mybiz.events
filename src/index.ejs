@@ -10,11 +10,11 @@ area: 'main'
 <%# Hero-section %>
 <section id="hero-section" class="scroll-target Ps Zi1 D-f Fld-c Ai-c W100p Mt-$headerH P5u;0;10u lg_D-g lg_Gtc-t2 lg_Clmg10u md:lg_P10u;0;15u lg:xxl_P10u;0;20u xxl_P8u;0;30u">
 	<h1 class="Mt0 Mb3u Fns8u Lnh120p Txa-c lg_Gc1 lg_Txa-s xl_Fns10u xxl_Fns13u xxl_Lnh130p">
-		<span>Подбираем деловые офлайн мероприятия </span>
+		<span>Подберем офлайн мероприятия</span>
 		<span class="D C-$accent350">под ваши задачи</span>
 	</h1>
 	<strong class="Fns4u Fnst-n Fnw400 Lnh150p Txa-c md_W90p lg_W100p lg_Gc1 lg_Gr2 lg_Txa-s lg_As-st xxl_Fns4u xxl_W85p">
-		Больше не нужно искать деловые мероприятия. Получайте только те, куда вам действительно стоит пойти.
+		Больше не нужно выбирать деловые мероприятия. Получайте только те, куда вам действительно стоит пойти.
 	</strong>
 
 	<%# decor %>
@@ -44,11 +44,13 @@ area: 'main'
 		<%- include('_includes/components/link-button.ejs', {
 			variant: "brand",
 			text: "Попробовать демо",
+			url: "#form-section",
 			className: "Mnh12u Mxw120u lg_Mnh11u lg_Mxw67u"
 		}) %>
 		<%- include('_includes/components/link-button.ejs', {
 			variant: "white",
 			text: "Перейти к тарифам",
+			url: "#price-section",
 			className: "Mnh12u Mxw120u lg_Mnh11u lg_Mxw67u"
 		}) %>
 
@@ -57,8 +59,8 @@ area: 'main'
 
 <%# Problems-section %>
 <section id="problems-section" class="scroll-target D-f Fld-c Ai-c Pb10u md:lg_Pb15u lg:xxl_Pb20u xxl_Pb30u">
-	<h2 class="Mt6u Mb4u sm_Mt10u Fns7u lg_Fns8u xxl_Fns11u Txa-c">Проблемы, которые мы решаем</h2>
-	<p class="Mt0 Mb6u sm_Mb8u md_Mb10u lg_Mb11u Fns4u xxl_Fns5u Txa-c">Три причины, по которым мероприятия проходят мимо вас</p>
+	<h2 class="Mt6u Mb4u sm_Mt10u Fns7u lg_Fns8u xxl_Fns11u Txa-c">Почему офлайн не работает у вас</h2>
+	<p class="Mt0 Mb6u lg_Mb11u Fns4u xxl_Fns5u Txa-c">Три причины, из-за которых вы так и не настроили этот канал</p>
 
 	<ul class="-All-sr D-f Fld-c Ai-c Gap4u sm_Gap7u W100p md_D-g md_Gtc-t2 md_Ai-st">
 		<% for (let card of it.problems) { %>
@@ -80,9 +82,9 @@ area: 'main'
 
 <%# Advantages-section %>
 <section class="D-f Fld-c Ai-c Pb10u md:lg_Pb15u lg:xxl_Pb20u xxl_Pb30u">
-	<h2 class="-My6u sm_Mt10u lg_Mt15u Fns7u lg_Fns8u xxl_Fns11u Txa-c">Преимущества</h2>
+	<h2 class="Mb0 sm_Mt10u lg_Mt15u Fns7u lg_Fns8u xxl_Fns11u Txa-c">Мы не "еще один агрегатор"</h2>
 
-	<ul class="-All-sr Mt6u sm_Mt8u md_Mt10u lg_Mt11u D-f Jc-c Fld-c Ai-c Gap4u sm_Gap7u W100p lg_Fld-r lg_Ai-str lg_Gap6u">
+	<ul class="-All-sr <sm_Mt6u sm_Mt8u md_Mt10u lg_Mt11u D-f Jc-c Fld-c Ai-c Gap4u sm_Gap7u W100p lg_Fld-r lg_Ai-str lg_Gap6u">
 		<% for (let card of it.advantages) { %>
 			<%- include('_includes/sections/advantages/card-advantage.ejs', {item: card}) %>
 		<% } %>
@@ -95,7 +97,7 @@ area: 'main'
 
 <%# Price-section %>
 <section id="price-section" class="scroll-target Mt6u sm_Mt10u lg_Mt15u D-f Fld-c Pb10u md:lg_Pb15u lg:xxl_Pb20u xxl_Pb30u lg_D-g lg_Gtc370;1fr;1fr lg_Gtr13u;11u;11u;1fr;82u lg_Clmg6u">
-	<h2 class="Fns7u Mb0 lg_Fns8u xxl_Fns11u Txa-c lg_As-c lg_Gr1 lg_Gc1/4">Тарифы</h2>
+	<h2 class="Fns7u Mb0 lg_Fns8u xxl_Fns11u Txa-c lg_As-e lg_Gr1 lg_Gc1/4">Тарифы</h2>
 	<p class="Mt5u Mb0 Fns4u lg_Fns5u lg:xl_Fnw600 Txa-c lg_Gr3 lg_Gc2/4 lg_Js-st lg_M0 xl_Fns7u xxl_Fns9u">Год подписки окупается с одной сделки.</p>
 
 	<%- include('_includes/sections/price/card-price-base.ejs') %>
@@ -127,9 +129,8 @@ area: 'main'
 	<h1 class="Fns7u md_Fns11u Lnh100p Fnw400 -My2u md_-My11u Txa">Регистрация</h1>
 	<div class="D-f Fld-c lg_D-g Gap6u lg_Gtc38p;1fr H">
 		<div class="Txa lg_Txa-l xl_Mxw130u lg_Mxw90u">
-			<h2 class="D-n lg_D-f Fns8u Lnh100p Fnw400">Готовы находить новые возможности?</h2>
-			<p class="Fns4u Lnh150p Mb2u Mt0">Оставьте email, чтобы получить доступ к персональной подборке событий. Мы пришлём ссылку для регистрации на вашу почту.</p>
-			<p class="Fns4u Lnh150p M0">Без спама. Только полезные мероприятия.</p>
+			<h2 class="D-n lg_D-f Fns8u Fnw400">Готовы находить новые возможности?</h2>
+			<p class="Fns4u Lnh150p Mb2u Mt0">Запишитесь в лист ожидания. Как только сервис станет доступен — мы пришлем вам письмо</p>
 		</div>
 		<div class="formdesigner-widget W100p Mxw184u Mnw93" data-id="248162"></div>
 	</div>
