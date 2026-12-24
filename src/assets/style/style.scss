@@ -7,24 +7,6 @@
 	),
 );
 
-a {
-	-webkit-tap-highlight-color: rgba(0, 0, 0, 0);
-	-webkit-touch-callout: none;
-}
-
-h1, h2, h3, h4, h5, h6,
-p, ul, ol, blockquote, figure {
-  margin: 0;
-}
-
-p {
-	line-height: 150%;
-}
-
-h2 {
-	font-weight: 400;
-}
-
 html {
 	--ml-core100: #FFF;
 	--ml-core150: #BAC8F3;
@@ -39,6 +21,19 @@ html {
 	--ml-accent350: #234BD0;
 	--ml-accent400: rgba(183, 197, 234, 0.80);
 	--ml-accent450: #EEEFF3;
+}
+
+a {
+	-webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+	-webkit-touch-callout: none;
+}
+
+p {
+	line-height: 150%;
+}
+
+h2 {
+	font-weight: 400;
 }
 
 .scroll-target {
@@ -58,8 +53,4 @@ html {
 
 .scroll-slide {
 	scroll-snap-align: start;
-}
-
-.badge {
-	@include ml.apply('Fnw400 Fns4u M0 P2.5u;3u Bd1;s;$core200 Bdrd7u Bgc-$accent450 lg_Bgc-$core100 W-mc');
 }
