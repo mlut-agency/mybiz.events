@@ -102,13 +102,17 @@ area: 'main'
 
 	<%- include('_includes/sections/price/card-price-base.ejs') %>
 
-	<scroll-carousel class="Mt11u lg_Gc2/4 lg_Gr4/6 lg_As-e lg_M0 no-js">
-		<p class="M0 Fns4u md_Fns5u">Посмотрите кейсы, чтобы сравнить:</p>
-		<ul class="scroll-track -All-sr Mt2.5u lg_Mt4u D-f Ai-str Gap4u Pr4u md_Pr10u lg_Pr20u Ovx-s Mr-4u md_Mr-10u lg_Mr-20u">
-			<% for (let card of it.cases) { %>
-				<%- include('_includes/sections/price/card-case.ejs', {item: card}) %>
-			<% } %>
-		</ul>
+	<scroll-carousel class="Mt11u lg_Gc2/4 lg_Gr4/6 lg_As-e lg_M0 no-js Mr-4u md_Mr-10u lg_Mr-20u">
+		<p class="M0 Fns4u md_Fns5u">Посмотрите кейсы, чтобы сравнить:</p>
+
+		<div class="swiper Mt2.5u lg_Mt4u">
+			<ul class="swiper-wrapper scroll-track -All-sr D-f Ai-str Pr4u md_Pr10u lg_Pr20u">
+				<% for (let card of it.cases) { %>
+					<%- include('_includes/sections/price/card-case.ejs', {item: card}) %>
+				<% } %>
+			</ul>
+		</div>
+
 		<div class="D-n md_D-f Gap6u Mt8u W-mc">
 			<button class="prev Tf -Rt180d <%= btnCss %> :-nojs_O0 :-nojs_Vs-h">
 				<svg width="28" height="28">
