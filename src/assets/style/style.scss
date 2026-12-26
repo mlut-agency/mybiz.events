@@ -41,10 +41,12 @@ h2 {
 }
 
 .scroll-track {
-	scroll-snap-type: x mandatory;
-	-webkit-overflow-scrolling: touch;
+	scroll-snap-type: x mandatory; //proximity
+	scroll-behavior: smooth;
 	scrollbar-width: none;
 	-ms-overflow-style: none;
+	gap: 16px;
+	overflow-x: auto;
 }
 
 .scroll-track::-webkit-scrollbar {
@@ -53,4 +55,11 @@ h2 {
 
 .scroll-slide {
 	scroll-snap-align: start;
+}
+
+scroll-carousel .swiper-slide {
+	width: clamp(240px, 70vw, 420px);
+	height: auto;
+	display: flex;
+	flex-direction: column;
 }
